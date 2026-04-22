@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+.pytest_cache/
+
+# PyInstaller
+build/
+dist/
+*.spec
+
+# Runtime artifacts
+*.db
+importiert/
+Teilnahmeliste_*.csv
+example_filled.pdf
+
+# OS
+.DS_Store
+Thumbs.db
